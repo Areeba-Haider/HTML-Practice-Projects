@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Progress Bar</title>
+  <style>
+
+    
+    .container {
+      background-color: rgb(196, 227, 253); 
+      width: 40%;
+      height: auto;
+      padding: 30px;
+      margin: 100px auto;              
+      border-radius: 15px;             
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2); 
+      text-align: center;              
+      font-family: Arial, sans-serif;
+    }
+
+    .container h2 {
+      color: #333;
+      margin-bottom: 20px;
+    }
+
+   
+    .progress-container {
+      width: 80%;
+      background-color: #eee;
+      border-radius: 10px;
+      margin: 0 auto;
+      height: 20px;
+      overflow: hidden;
+    }
+
+    
+    .progress-bar {
+      width: 0%;
+      height: 100%;
+      background-color: #570136;
+      animation: fillBar 5s ease-in-out 1s infinite;
+    }
+
+   
+    @keyframes fillBar {
+      0% { width: 0%; }
+      80% { width: 80%; }
+      95% { width: 95%; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h2>Progress Bar Animation</h2>
+    <div class="progress-container">
+      <div class="progress-bar"></div>
+    </div>
+  </div>
+
+</body>
+</html>
